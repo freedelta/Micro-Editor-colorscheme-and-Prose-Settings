@@ -1,0 +1,72 @@
+
+# Abbott — Micro colorscheme
+# Based on https://github.com/bcat/abbott.vim
+# Original colorscheme by Jonathan Rascher
+# ISC License
+
+color-link default "#d8ff84,#231c14"
+
+# Syntax
+color-link comment "italic #fbb32f"
+color-link comment.bright "italic #fbb32f"
+color-link constant "#f63f05"
+color-link constant.string "#e6a2f3"
+color-link constant.string.url "underline #e6a2f3"
+color-link constant.number "#f63f05"
+color-link constant.bool "#f63f05"
+color-link identifier "#8ccdf0"
+color-link identifier.class "#3f91f1"
+color-link identifier.var "#8ccdf0"
+color-link identifier.macro "#ec6c99"
+color-link statement "bold #d80450"
+color-link symbol "bold #d8ff84"
+color-link symbol.operator "bold #d8ff84"
+color-link symbol.brackets "#d8ff84"
+color-link symbol.tag "underline #e6a2f3"
+color-link preproc "#ec6c99"
+color-link type "#24a507"
+color-link type.keyword "#24a507"
+color-link special "#fef3b4"
+color-link underlined "underline #e6a2f3"
+color-link error "#231c14,#d80450"
+color-link todo "bold #231c14,#fbb32f"
+
+# Editor interface
+color-link selection "#d8ff84,#273900"
+color-link statusline "bold #231c14,#3f91f1"
+color-link statusline.inactive "#231c14,#39a78d"
+color-link statusline.suggestions "#fef3b4,#745d42"
+color-link tabbar "#231c14,#39a78d"
+color-link tabbar.active "bold #231c14,#3f91f1"
+
+# Line numbers and cursor
+# make line number invisible for left margin simulation
+color-link line-number "#3c3022"
+color-link current-line-number "bold #4d3d2b,#3c3022"
+# deactivate current line color
+#color-link cursor-line "#4d3d2b,#3c3022"
+color-link color-column "#d8ff84,#3c3022"
+color-link indent-char "#00ff7f"
+color-link divider "#231c14,#39a78d"
+
+# Messages and indicators
+color-link message "bold #3f91f1"
+color-link error-message "#231c14,#d80450"
+color-link gutter-info "#39a78d"
+color-link gutter-error "#d80450"
+color-link gutter-warning "#fbb32f"
+
+# Search and matching
+color-link hlsearch "#231c14,#fef3b4"
+color-link match-brace "bold #231c14,#745d42"
+
+# Diff
+color-link diff-added "bold #231c14,#a0ea00"
+color-link diff-modified "#231c14,#ec6c99"
+color-link diff-deleted "#231c14,#d80450"
+
+# Other
+color-link ignore "#745d42"
+color-link scrollbar "#745d42"
+color-link trailingws "#231c14,#d80450"
+color-link tab-error "#231c14,#d80450"

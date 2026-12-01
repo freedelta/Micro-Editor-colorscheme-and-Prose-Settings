@@ -1,0 +1,17 @@
+{
+    "autoindent": false,
+    "colorscheme": "abbott-tc",
+    "hlsearch": true,
+    "rmtrailingws": true,
+    "savecursor": true,
+    "saveundo": true,
+    "scrollmargin": 5,
+    "scrollspeed": 1,
+    "softwrap": true,
+    "statusformatl": "$(filename) $(modified)",
+    "statusformatr": "$(line):$(col) | $(percentage)",
+    "tabalways": false,
+    "tabstospaces": true,
+    "truecolor": true,
+    "wordwrap": true
+}
